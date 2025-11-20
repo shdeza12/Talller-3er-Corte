@@ -1,1 +1,0 @@
-# Talller-3er-Corte
